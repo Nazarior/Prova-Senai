@@ -1,0 +1,89 @@
+<div class="container">
+
+  <div class="titulo">
+    <h1>Lista de Tarefas</h1>
+  </div>
+
+  <div class="Formulario">
+
+    <!-- BLOCO 1 -->
+    <div class="campo1">
+      <h3>A fazer:</h3>
+      <input [(ngModel)]="fazer">
+
+      <div class="mostrartarefa">
+        <button (click)="adicionarFazer()">Adicionar tarefa</button>
+        
+      </div>
+
+      <p *ngIf="listaFazer.length === 0">
+        Nenhuma atividade para fazer
+      </p> 
+
+      <ul>
+        <li *ngFor="let item of listaFazer; let i = index">
+          {{ item }}
+          <button (click)="removerFazer(i)">🗑️</button> 
+          <button (click)= "moverFazer(i)"> ➡️</button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- BLOCO 2 -->
+    <div class="campo2">
+      <h3>Em andamento:</h3>
+      <input [(ngModel)]="andamento">
+
+      <div class="mostrartarefa">
+        <button (click)="adicionarAndamento()">Adicionar tarefa</button>
+        
+      </div>
+      <p *ngIf="listaAndamento.length === 0">
+        Nenhuma atividade em andamento 
+      </p>
+
+      <ul>
+        <li *ngFor="let item of listaAndamento; let i = index">
+          {{ item }}
+          <button (click)="removerAndamento(i)">🗑️</button>
+           <button (click)= "moverAndamento(i)"> ➡️</button> 
+        </li>
+      </ul>
+    </div>
+
+    <!-- BLOCO 3 -->
+    <div class="campo3">
+      <h3>Concluído:</h3>
+      <input [(ngModel)]="concluido">
+
+      <div class="mostrartarefa">
+        <button (click)="adicionarConcluido()">Adicionar tarefa</button>
+        
+      </div>
+      <p *ngIf="listaConcluido.length === 0">
+        Nenhuma atividade concluída
+      </p>
+
+
+      <ul>
+        <li *ngFor="let item of listaConcluido; let i = index">
+          {{ item }}
+          <button (click)="removerConcluido(i)">🗑️</button>
+        </li>
+      </ul>
+    </div>
+      <ul>
+
+
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+  <div class="petala"></div>
+
+
